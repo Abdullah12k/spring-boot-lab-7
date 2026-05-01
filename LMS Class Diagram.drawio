@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="‫الصفحة-1‬" id="cTTaY5nmeBmm_mhCJuuf">
+    <mxGraphModel dx="1030" dy="567" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Course" vertex="1">
+          <mxGeometry height="270" width="210" x="350" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-2" parent="ewHpbgfXgCcLjxOpAmCG-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: String {NotEmpty}&lt;div&gt;-&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- name: String {NotEmpty}&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- teacherId: String {NotEmpty}&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- creditHour: int {NotNull}&lt;/div&gt;&lt;div&gt;- department: String {NotEmpty}&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-3" parent="ewHpbgfXgCcLjxOpAmCG-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="210" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-4" parent="ewHpbgfXgCcLjxOpAmCG-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ CRUD&lt;div&gt;+ getTotalHours: int&lt;/div&gt;&lt;div&gt;+ getCoursesByTeacher: ArrayList&amp;lt;Course&amp;gt;&lt;/div&gt;&lt;div&gt;+ updateTeacher: boolean&lt;/div&gt;&lt;div&gt;+ changeDepartment: boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="210" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Assignment" vertex="1">
+          <mxGeometry height="270" width="220" x="580" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-6" parent="ewHpbgfXgCcLjxOpAmCG-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: String {NotEmpty}&lt;div&gt;- courseId:&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;String {NotEmpty}&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- title: String {NotEmpty}&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- marks: double {NotNull}&lt;/div&gt;&lt;div&gt;- dueTime: LocalDateTime {NotNull}&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-7" parent="ewHpbgfXgCcLjxOpAmCG-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-8" parent="ewHpbgfXgCcLjxOpAmCG-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ CRUD&lt;div&gt;+ getOverDue : Arraylist&amp;lt;Assignmnet&amp;gt;&lt;/div&gt;&lt;div&gt;+ getAvgMarks: double&lt;/div&gt;&lt;div&gt;+ getBetween:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ArrayList&amp;lt;Assihnment&amp;gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+ getClose:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ArrayList&amp;lt;Assihnment&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="220" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-9" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Session" vertex="1">
+          <mxGeometry height="220" width="260" x="50" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-10" parent="ewHpbgfXgCcLjxOpAmCG-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: String {NotEmpty}&lt;div&gt;- courseId: String {NotEmpty}&lt;/div&gt;&lt;div&gt;- roomNumber: String {NotEmpty}&lt;/div&gt;&lt;div&gt;- day String {NotEmpty}&lt;/div&gt;&lt;div&gt;- time: LocalDateTime{notnull}&lt;/div&gt;" vertex="1">
+          <mxGeometry height="94" width="260" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-11" parent="ewHpbgfXgCcLjxOpAmCG-9" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ewHpbgfXgCcLjxOpAmCG-12" parent="ewHpbgfXgCcLjxOpAmCG-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ CRUD&lt;div&gt;+ getSessionByRoom: ArrayList&amp;lt;Session&amp;gt;&lt;/div&gt;&lt;div&gt;+ isRoomUsed: boolean&lt;/div&gt;&lt;div&gt;+getSessionByDay: ArrayList&amp;lt;Session&amp;gt;&lt;/div&gt;&lt;div&gt;+updateRoom: boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="260" y="128" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
